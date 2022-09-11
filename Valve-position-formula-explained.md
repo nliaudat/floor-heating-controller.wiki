@@ -1,11 +1,11 @@
-You can change the valve position formula
+You can change the valve position formula in [config.yaml](https://github.com/nliaudat/floor-heating-controller/blob/main/config.yaml)
 
 `"round(((((id(${ch1_thermostat_name}_thermostat).target_temperature_high + id(${ch1_thermostat_name}_thermostat).target_temperature_low)/2 - id(${ch1_thermostat_name}_thermostat).current_temperature)+1)/2)/0.1)*0.1;"`
 
                  #################
                 # Formula explanation : 
                 #################
-                # // get info from climate
+                # // get info from climate sensors
                 # float current_temp = id(${ch1_thermostat_name}_thermostat).current_temperature;
                 # float target_temp_low = id(${ch1_thermostat_name}_thermostat).target_temperature_low;
                 # float target_temp_high = id(${ch1_thermostat_name}_thermostat).target_temperature_high ;
