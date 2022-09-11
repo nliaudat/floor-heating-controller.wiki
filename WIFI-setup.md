@@ -1,0 +1,1 @@
+Wifi setup can be done without hard config be enabling [AP mode](https://esphome.io/components/wifi.html?highlight=wifi)
