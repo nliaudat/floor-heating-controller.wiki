@@ -2,6 +2,9 @@ The linear calculation in heating_channel_linear.yaml.
 
 It take the (target temperature)- (real temperature) and map it from 0=full closed to 1=full open
 
+![linear_plot](https://github.com/nliaudat/floor-heating-controller/assets/6782613/703c4a9e-859b-45e8-956a-2e4601daf4ff)
+
+
 `"round(((((id(${ch1_thermostat_name}_thermostat).target_temperature_high + id(${ch1_thermostat_name}_thermostat).target_temperature_low)/2 - id(${ch1_thermostat_name}_thermostat).current_temperature)+1)/2)/0.1)*0.1;"`
 
                  #################
