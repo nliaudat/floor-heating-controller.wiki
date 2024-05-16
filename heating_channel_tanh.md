@@ -15,15 +15,11 @@ The additionnal parameter is :
 The formula is : 
 
 
-`// Non-linear mapping parameters for heating scenario`
+		// Non-linear mapping parameters for heating scenario
+		float A_heating = 1.0;  // Scaling factor for heating scenario
+		float B_heating = ${tanh_steepness};    // Steepness parameter for heating scenario
+		float C_heating = 0.0;    // Shift parameter for heating scenario
 
-`float A_heating = 100.0;  // Scaling factor for heating scenario`
-
-`float B_heating = ${tanh_steepness};    // Steepness parameter for heating scenario`
-
-`float C_heating = 0.0;    // Shift parameter for heating scenario`
-
-`// Calculate valve position using non-linear mapping function`
-
-`float target_position = A_heating * tanh(B_heating * diff_temp + C_heating);`
+		// Calculate valve position using non-linear mapping function
+		float target_position = A_heating * tanh(B_heating * diff_temp + C_heating);
 
