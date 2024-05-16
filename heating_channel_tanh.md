@@ -12,4 +12,18 @@ The additionnal parameter is :
 
 ![tanh_plot](https://github.com/nliaudat/floor-heating-controller/assets/6782613/958d41f8-109e-4d02-ace8-0586fbd23a2d)
 
+The formula is : 
+
+
+`// Non-linear mapping parameters for heating scenario`
+
+`float A_heating = 100.0;  // Scaling factor for heating scenario`
+
+`float B_heating = ${tanh_steepness};    // Steepness parameter for heating scenario`
+
+`float C_heating = 0.0;    // Shift parameter for heating scenario`
+
+`// Calculate valve position using non-linear mapping function`
+
+`float target_position = A_heating * tanh(B_heating * diff_temp + C_heating);`
 
