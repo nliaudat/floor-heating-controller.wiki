@@ -1,28 +1,29 @@
-### Calculation of Back EMF (`V_{BEMF}`) for a 3V Motor with Maximum 120mA
+Calculation of Back EMF (VBEMF) for a 3V Motor with Maximum 120mA
 
-**Given data:**
-- Rated Voltage (`V_{rated}`): 3V
-- Maximum Current (`I_{max}`): 120mA (or 0.120A)
-- Coil Resistance (`R_{motor}`): To be determined (Let's call it `R`)
+Given data:
 
-#### Calculating Motor Resistance (`R_{motor}`):
+    Rated Voltage (Vrated): 3V
+    Maximum Current (Imax): 120mA (or 0.120A)
+    Coil Resistance (Rmotor): To be determined (Let's call it R)
 
-First, we need to find the resistance of the motor (`R_{motor}`). We know that at maximum current, the voltage drop across the motor's resistance is equal to the rated voltage:
+Calculating Motor Resistance (Rmotor):
 
-`V_{rated} = I_{max} \times R_{motor}`
+First, we need to find the resistance of the motor (Rmotor). We know that at maximum current, the voltage drop across the motor's resistance is equal to the rated voltage:
 
-`R_{motor} = \frac{V_{rated}}{I_{max}}`
+    Vrated = Imax × Rmotor
 
-`R_{motor} = \frac{3V}{0.120A} = 25 \Omega`
+    Rmotor = Vrated / Imax
 
-#### Calculating Back EMF (`V_{BEMF}`):
+    Rmotor = 3V / 0.120A = 25 Ω
 
-Now, we can use this resistance value to calculate the back EMF (`V_{BEMF}`):
+Calculating Back EMF (VBEMF):
 
-`V_{BEMF} = (V_{rated} - (I_{NL} \times R_{motor}))`
+Now, we can use this resistance value to calculate the back EMF (VBEMF):
 
-`V_{BEMF} = (3V - (0.02A \times 25 \Omega))`
+    VBEMF = (Vrated - (INL × Rmotor))
 
-`V_{BEMF} = (3V - 0.5V) = 2.5V`
+    VBEMF = (3V - (0.02A × 25 Ω))
 
-So, with a maximum current of 120mA, the estimated back EMF voltage (`V_{BEMF}`) of the motor is approximately 2.5 volts.
+    VBEMF = (3V - 0.5V) = 2.5V
+
+So, with a maximum current of 120mA, the estimated back EMF voltage (VBEMF) of the motor is approximately 2.5 volts.
