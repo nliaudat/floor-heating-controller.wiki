@@ -3,17 +3,17 @@ Welcome to the floor-heating-controller wiki!
 <ul>
 <li>General
     <ul>
-      <li>[WIFI-setup](https://github.com/nliaudat/floor-heating-controller/wiki/WIFI-setup)</li>
-      <li>[Standalone mode](https://github.com/nliaudat/floor-heating-controller/wiki/Standalone-(no-hassio))</li>
+      <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/WIFI-setup">WIFI-setup</a></li>
+      <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/Standalone-(no-hassio)">Standalone mode</a></li>
     </ul>
 </li>
 <li>Heating mode
     <ul>
-      <li>[Hassio controlled](https://github.com/nliaudat/floor-heating-controller/wiki/Hassio-custom-climate-components)</li>
+      <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/Hassio-custom-climate-components">Hassio controlled</a></li>
       <li>PID</li>
-      <li>[Linear](https://github.com/nliaudat/floor-heating-controller/wiki/heating_channel_linear)</li>
-      <li>[TanH](https://github.com/nliaudat/floor-heating-controller/wiki/heating_channel_tanh)</li>
-      <li>[Boost](https://github.com/nliaudat/floor-heating-controller/wiki/Heating-boost)</li>
+      <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/heating_channel_linear">Linear</a></li>
+      <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/heating_channel_tanh">TanH</a></li>
+      <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/Heating-boost">Boost</a></li>
     </ul>
 </li>
 </ul>
