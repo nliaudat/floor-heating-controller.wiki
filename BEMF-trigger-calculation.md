@@ -98,7 +98,7 @@ Given that the stall current (Istall) is the maximum current (Imax), which is 12
 
 So, the internal resistance (Rmotor) of the motor is approximately 0.667Ω.
 
-# Finally : 
+## Fallback : 
 
 To calculate the stall voltage (Vstall), you can use Ohm's Law, which states:
 
@@ -118,5 +118,14 @@ Given that the stall current (Istall) is approximately 120mA and the internal re
 
 So, the stall voltage (Vstall) of the motor is approximately 0.08 volts or 80 millivolts.
 
-so we're back on our feet again :)
+_so we're back on our feet again :)_
+
+The BEMF trigger should be 6 x 0.08 = 0.48 **BUT**
+
+# The bump of socket problem in HmIP-VDMOT
+HmIP-VDMOT bumps out of its socket frequently. 
+
+I recommend to divid the BEMF value by factor 4.5 to be approx 0.105 mV
+
+
 
