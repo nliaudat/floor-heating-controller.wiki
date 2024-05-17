@@ -1,4 +1,4 @@
-Calculation of Back EMF (VBEMF) for a 3V Motor with Maximum 120mA
+Calculation of Back EMF (VBEMF) for a 3V Motor with Maximum 120mA (HmIP-VDMOT as sample)
 
 Given data:
 
