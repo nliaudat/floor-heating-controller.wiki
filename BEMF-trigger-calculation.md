@@ -118,4 +118,5 @@ Given that the stall current (Istall) is approximately 120mA and the internal re
 
 So, the stall voltage (Vstall) of the motor is approximately 0.08 volts or 80 millivolts.
 
-**You have to set the BEMF trigger to 0,08**
+so we're back on our feet again :)
+
