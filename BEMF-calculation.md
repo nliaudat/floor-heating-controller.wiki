@@ -100,13 +100,14 @@ So, the internal resistance (Rmotor) of the motor is approximately 0.667Ω.
 
 # Finally : 
 
-To calculate the stall voltage (VstallVstall​), you can use Ohm's Law, which states:
+To calculate the stall voltage (Vstall), you can use Ohm's Law, which states:
 
     Vstall=Istall×Rmotor
 
 Where:
 
 Istall is the stall current.
+
 Rmotor is the internal resistance of the motor.
 
 Given that the stall current (Istall) is approximately 120mA and the internal resistance (Rmotor) is 0.667Ω, you can calculate Vstall​ as follows:
@@ -115,4 +116,6 @@ Given that the stall current (Istall) is approximately 120mA and the internal re
 
     Vstall=0.08004V (80 mV)
 
-So, the stall voltage (Vstall) of the motor is approximately 0.08004 volts or 80.04 millivolts.
+So, the stall voltage (Vstall) of the motor is approximately 0.08 volts or 80 millivolts.
+
+**You have to set the BEMF trigger to 0,08**
