@@ -30,10 +30,7 @@ Now, we can use this resistance value to calculate the back EMF (VBEMF):
 
 So, with a maximum current of 120mA, the estimated back EMF voltage (VBEMF) of the motor is approximately 2.5 volts.
 
-# In Practice : 
-## The opamp gain
-
-we have an integrated opamp with 6x gain
+# In Theory #2 : 
 
 ## Calculation of Back EMF (VBEMF) for a 3V Motor with Maximum 120mA and 0.015 A No-load Current
 (when valves is opening)
@@ -66,3 +63,36 @@ Now, we can use this resistance value to calculate the back EMF (VBEMF):
     VBEMF = (3V - 0.375V) = 2.625V
 
 So, with a maximum current of 120mA and a no-load current of 0.015A, the estimated back EMF voltage (VBEMF) of the motor is approximately 2.625 volts.
+
+# In Practice : 
+## The opamp gain
+
+we have an integrated opamp with 6x gain
+
+## The max BEMF value
+The maximum BEMF value mesured is in my case 490 Mv
+With the 6x opamp, it results to approx 80 Mv really at endstop
+
+If the back EMF (VBEMF) is maximum 80mV (millivolts), then we can directly use this value to calculate the internal resistance of the motor.
+
+If the maximum back EMF (VBEMF) is 80mV, we can directly use this value to calculate the internal resistance of the motor.
+
+Given:
+
+    Back EMF (VBEMF): 80mV (0.080V)
+    Rated Voltage (Vrated): 3V
+
+To calculate the internal resistance (Rmotor), we can use Ohm's Law:
+
+    Rmotor = VBEMF / Istall
+
+Where:
+
+VBEMF is the back EMF voltage (0.080V).
+Istall is the stall current.
+
+Given that the stall current (Istall) is the maximum current (Imax), which is 120mA or 0.120A, we can calculate Rmotor:
+
+    Rmotor = 0.080V / 0.120A = 0.667Ω
+
+So, the internal resistance (Rmotor) of the motor is approximately 0.667Ω.
