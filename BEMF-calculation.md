@@ -70,8 +70,8 @@ So, with a maximum current of 120mA and a no-load current of 0.015A, the estimat
 we have an integrated opamp with 6x gain
 
 ## The max BEMF value
-The maximum BEMF value mesured is in my case 490 Mv
-With the 6x opamp, it results to approx 80 Mv really at endstop
+The maximum BEMF value mesured is in my case 490mV
+With the 6x opamp, it results to approx 80mV really at endstop
 
 If the back EMF (VBEMF) is maximum 80mV (millivolts), then we can directly use this value to calculate the internal resistance of the motor.
 
