@@ -6,7 +6,6 @@ Welcome to the floor-heating-controller wiki!
       <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/WIFI-setup">WIFI-setup</a></li>
       <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/Standalone-(no-hassio)">Standalone mode</a></li>
       <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/Bemf-explanation">BEMF explanation</a></li>
-
     </ul>
 </li>
 <li>Heating mode
