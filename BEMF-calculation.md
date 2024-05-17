@@ -71,6 +71,7 @@ we have an integrated opamp with 6x gain
 
 ## The max BEMF value
 The maximum BEMF value mesured is in my case 490mV
+
 With the 6x opamp, it results to approx 80mV really at endstop
 
 If the back EMF (VBEMF) is maximum 80mV (millivolts), then we can directly use this value to calculate the internal resistance of the motor.
@@ -96,3 +97,22 @@ Given that the stall current (Istall) is the maximum current (Imax), which is 12
     Rmotor = 0.080V / 0.120A = 0.667Ω
 
 So, the internal resistance (Rmotor) of the motor is approximately 0.667Ω.
+
+# Finally : 
+
+To calculate the stall voltage (VstallVstall​), you can use Ohm's Law, which states:
+
+    Vstall=Istall×Rmotor
+
+Where:
+
+Istall is the stall current.
+Rmotor is the internal resistance of the motor.
+
+Given that the stall current (Istall) is approximately 120mA and the internal resistance (Rmotor) is 0.667Ω, you can calculate Vstall​ as follows:
+
+    Vstall=(0.120A)×(0.667Ω)
+
+    Vstall=0.08004V (80 mV)
+
+So, the stall voltage (Vstall) of the motor is approximately 0.08004 volts or 80.04 millivolts.
