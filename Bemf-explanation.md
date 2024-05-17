@@ -29,3 +29,6 @@ Where:
 - \( E \) is the BEMF.
 - \( I \) is the current flowing through the motor.
 - \( R \) is the resistance of the armature windings.
+
+## To get more informations : 
+https://www.precisionmicrodrives.com/ab-021
