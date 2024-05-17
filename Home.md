@@ -10,7 +10,7 @@ Welcome to the floor-heating-controller wiki!
 <li>Heating mode
     <ul>
       <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/Hassio-custom-climate-components">Hassio controlled</a></li>
-      <li>PID</li>
+      <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/heating_channel_PID">PID</a></li>
       <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/heating_channel_linear">Linear</a></li>
       <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/heating_channel_tanh">TanH</a></li>
       <li><a href="https://github.com/nliaudat/floor-heating-controller/wiki/Heating-boost">Boost</a></li>
