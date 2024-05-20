@@ -56,7 +56,8 @@ So, with a maximum current of 120mA and a no-load current of 0.015A, the estimat
 # In Practice : 
 ## The opamp gain
 
-we have an integrated opamp with 6x gain
+1) We have an integrated opamp with 6x gain and 
+2) The L9110s motor driver is not well documented so the real motor resistance mesured can be inducted by the L9110 chip.
 
 ## The max BEMF value
 The maximum BEMF value mesured is in my case 490mV
