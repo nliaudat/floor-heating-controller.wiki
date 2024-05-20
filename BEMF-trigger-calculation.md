@@ -1,10 +1,10 @@
 # In Theory : 
 
-Calculation of Back EMF (VBEMF) for a 3V Motor with Maximum 120mA (HmIP-VDMOT as sample)
+Calculation of Back EMF (VBEMF) for a 3.3V motor with maximum 120mA (HmIP-VDMOT as sample)
 
 Given data:
 
-    Rated Voltage (Vrated): 3V
+    Rated Voltage (Vrated): 3.3V
     Maximum Current (Imax): 120mA (or 0.120A)
     Coil Resistance (Rmotor): To be determined (Let's call it R)
 
@@ -16,7 +16,7 @@ First, we need to find the resistance of the motor (Rmotor). We know that at max
 
     Rmotor = Vrated / Imax
 
-    Rmotor = 3V / 0.120A = 25 Ω
+    Rmotor = 3.3V / 0.120A = 27.5 Ω
 
 Calculating Back EMF (VBEMF):
 
@@ -24,45 +24,34 @@ Now, we can use this resistance value to calculate the back EMF (VBEMF):
 
     VBEMF = (Vrated - (INL × Rmotor))
 
-    VBEMF = (3V - (0.02A × 25 Ω))
+    VBEMF = (3.3V - (0.02A × 27.5 Ω))
 
-    VBEMF = (3V - 0.5V) = 2.5V
+    VBEMF = (3.3V - 0.55V) = 2.75V
 
-So, with a maximum current of 120mA, the estimated back EMF voltage (VBEMF) of the motor is approximately 2.5 volts.
+So, with a maximum current of 120mA, the estimated back EMF voltage (VBEMF) of the motor is approximately 2.75 volts.
 
 # In Theory #2 : 
 
-## Calculation of Back EMF (VBEMF) for a 3V Motor with Maximum 120mA and 0.015 A No-load Current
+## Calculation of Back EMF (VBEMF) for a 3.3V motor with maximum 120mA and 0.015 as No-load current
 (when valves is opening)
 
 Given data:
 
-    Rated Voltage (Vrated): 3V
+    Rated Voltage (Vrated): 3.3V
     Maximum Current (Imax): 120mA (or 0.120A)
     No-load Current (INL): 0.015A
     Coil Resistance (Rmotor): To be determined (Let's call it R)
 
-Calculating Motor Resistance (Rmotor):
-
-First, we need to find the resistance of the motor (Rmotor). We know that at maximum current, the voltage drop across the motor's resistance is equal to the rated voltage:
-
-    Vrated = Imax × Rmotor
-
-    Rmotor = Vrated / Imax
-
-    Rmotor = 3V / 0.120A = 25 Ω
-
 Calculating Back EMF (VBEMF):
 
-Now, we can use this resistance value to calculate the back EMF (VBEMF):
 
     VBEMF = (Vrated - (INL × Rmotor))
 
-    VBEMF = (3V - (0.015A × 25 Ω))
+    VBEMF = (3.3V - (0.015A × 27.5 Ω))
 
-    VBEMF = (3V - 0.375V) = 2.625V
+    VBEMF = (3.3V - 0.4125V) = 2.8875V
 
-So, with a maximum current of 120mA and a no-load current of 0.015A, the estimated back EMF voltage (VBEMF) of the motor is approximately 2.625 volts.
+So, with a maximum current of 120mA and a no-load current of 0.015A, the estimated back EMF voltage (VBEMF) of the motor is approximately 2.85 volts.
 
 # In Practice : 
 ## The opamp gain
@@ -81,7 +70,7 @@ If the maximum back EMF (VBEMF) is 80mV, we can directly use this value to calcu
 Given:
 
     Back EMF (VBEMF): 80mV (0.080V)
-    Rated Voltage (Vrated): 3V
+    Rated Voltage (Vrated): 3.3V
 
 To calculate the internal resistance (Rmotor), we can use Ohm's Law:
 
