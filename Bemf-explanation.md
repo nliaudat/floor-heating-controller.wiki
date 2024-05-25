@@ -22,7 +22,7 @@ In a brushed DC motor, when current flows through the windings in the armature (
 ## Mathematical Representation
 
 The relationship between the applied voltage \( V \), BEMF \( E \), armature current \( I \), and armature resistance \( R \) can be expressed as:
-\[ V = E + I \cdot R \]
+\[ V = E + I * R \]
 
 Where:
 - \( V \) is the applied voltage.
