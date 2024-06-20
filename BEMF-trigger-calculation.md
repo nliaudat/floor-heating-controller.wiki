@@ -117,7 +117,7 @@ HmIP-VDMOT bumps out of its socket frequently.
 
 For previous 2024.6.1 esphome,I recommend to divid the BEMF value by factor 4.5 to be approx 0.105 mV
 
-For >= 2024.6.1 esphome,I recommend to divid the BEMF value by factor 1.5 to be approx 0.32 mV
+For >= 2024.6.1 esphome,I recommend to divid the BEMF value by factor 1.45 to be approx 0.33 mV
 
 The calcutations upper are for motor only, not for gearbox motor as in HmIP-VDMOT.
 The viscous friction coefficient cannot be calcutated for such models.
