@@ -66,8 +66,6 @@ With the 6x opamp, it results to approx 80mV really at endstop
 
 If the back EMF (VBEMF) is maximum 80mV (millivolts), then we can directly use this value to calculate the internal resistance of the motor.
 
-If the maximum back EMF (VBEMF) is 80mV, we can directly use this value to calculate the internal resistance of the motor.
-
 Given:
 
     Back EMF (VBEMF): 80mV (0.080V)
