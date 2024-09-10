@@ -22,7 +22,7 @@ The following hassio automation increase the boost factor from 5% per minus degr
 			data:
 			  value: >
 					{% if states('sensor.day_2_mean_temp') | int < states('sensor.outdoor_temperature') | int %}
-					{{ 100 +(states('sensor.day_2_mean_temp') | int - states('sensor.outdoor_temperature') | int)*10/2}}
+					{{ 100 +(states('sensor.outdoor_temperature') | int - states('sensor.day_2_mean_temp') | int)*10/2}}
 					{% else %}
 					100
 					{% endif -%}
