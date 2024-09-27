@@ -121,7 +121,8 @@ The viscous friction coefficient cannot be calcutated for such models.
 
 # NodeMCU internal ADC divider
 
-Some boards like NodeMCUv2 needs to multiply ADC reading by 3.3 to provide accurate result because they have built-in voltage divider on ADC pin
-https://esphome.io/components/sensor/resistance#note
+Some boards like NodeMCUv2 needs to multiply ADC reading by 3.3 to provide accurate result because they have built-in voltage divider on ADC pin.
+
+ref : https://esphome.io/components/sensor/resistance#note
 
 
